@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:gravity="center"
+    >
+
+ <RelativeLayout
+     android:layout_width="wrap_content"
+     android:layout_height="wrap_content"
+>
+
+    <Button
+        android:id="@+id/d_b_login3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/d_e_Username"
+        android:layout_marginTop="110dp"
+        android:text="Registration"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/d_b_login2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/d_e_Username"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="48dp"
+        android:layout_toRightOf="@+id/d_b_login2"
+        android:text="Login"
+        android:textSize="20sp" />
+
+    <EditText
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/d_e_Username"
+        android:layout_marginTop="-161dp"
+        android:hint="Username"
+        android:textSize="30sp"
+
+        />
+
+    <EditText
+        android:id="@+id/d_e_Username"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="Password"
+        android:textSize="30sp"
+
+        />
+
+</RelativeLayout>
+
+
+
+</RelativeLayout>
+
+
